@@ -16,3 +16,9 @@
 * Logged in users can write reviews for products that they have purchased.
 ## 5. Categories
 * Users can select different categories to view only items from the selected category.
+## 6.  Favorites
+* Users can click a favorite icon next to an item to add it to their favorites.
+* Users have a my-favorites page where they can view items that they have added to their favorites.
+## 7.  Search Bar
+* Users can search for an item by key-words or category via a search bar inside of the navigation bar.
+* Items displayed will be filtered based on search results.
