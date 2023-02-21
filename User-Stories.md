@@ -4,24 +4,24 @@
 
 ### Sign Up
 
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form modal.
   * When I'm on the `/signup` page:
     * I would like to be able to enter my email, name, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
+    * I would like the website to log me in upon successful completion of the sign-up form and close the modal upon submit.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the modal with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Log in
 
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in modal.
+  * When I'm on the `/login` modal:
+    * I would like to be able to enter my email and password on a clearly laid out modal.
+    * I would like the website to log me in upon successful completion of the log-in form, and close the modal after.
       * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+  * When I enter invalid data on the log-up modal:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the modal with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
@@ -44,6 +44,7 @@
 
 * As a logged in user, I want to be able to post products for sale.
   * When I'm on the `/new-product` page:
+    * A modal will open for me to input information about the product that I wish to list.
     * I can create a new product listing that other users can see and add to their carts.
       
 
@@ -57,7 +58,8 @@
 ### Updating Products
 
 * As a logged in user, I want to be able to edit my product listings by clicking an Edit button associated with the product.
-  
+  * Clicking the edit button will open up a modal containing pre-populated information about my product that I can change and submit.
+
 ### Deleting Products
 
 * As a logged in user, I want to be able to delete my Products by clicking a Delete button associated with the product on my listings page.
@@ -74,6 +76,7 @@
 ### Viewing My Cart
 
 * As a logged in user, I want to be able to view the products in my cart.
+`*When clicking on the my-cart icon, I will be redirected to the '/my-cart' page (not modal).
   * When I'm on the `/my-cart` page:
     * I can view the products that I have added to my cart.
      
@@ -81,8 +84,10 @@
 ### Updating Cart
 
 * As a logged in user, I want to be able to change the quantity of items that are in my cart.
-  
+  * I can click on arrow buttons next to the product name or manually type in a number to change the quantity.
+ 
 ### Deleting Products
 
 * As a logged in user, I want to be able to delete an item from my cart.
+  *I can click a delete button next to the product in my cart in order to remove it from my shopping cart.
     
